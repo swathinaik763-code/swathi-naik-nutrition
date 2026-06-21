@@ -1,0 +1,410 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f8fffa;
+color:#222;
+line-height:1.6;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+position:sticky;
+top:0;
+z-index:1000;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 8%;
+
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+
+box-shadow:0 2px 15px rgba(0,0,0,0.08);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#1b4332;
+}
+
+.navbar nav a{
+margin-left:25px;
+font-weight:500;
+color:#333;
+transition:0.3s;
+}
+
+.navbar nav a:hover{
+color:#2d6a4f;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+min-height:90vh;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:60px 8%;
+
+background:linear-gradient(
+135deg,
+#f8fff8,
+#d8f3dc
+);
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.tag{
+display:inline-block;
+background:#d8f3dc;
+padding:10px 18px;
+border-radius:30px;
+font-size:14px;
+font-weight:600;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:58px;
+line-height:1.2;
+color:#1b4332;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+color:#555;
+margin-bottom:35px;
+}
+
+.hero-buttons{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.btn-primary{
+background:#2d6a4f;
+color:white;
+padding:15px 30px;
+border-radius:40px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn-primary:hover{
+transform:translateY(-3px);
+}
+
+.btn-secondary{
+border:2px solid #2d6a4f;
+color:#2d6a4f;
+padding:15px 30px;
+border-radius:40px;
+font-weight:600;
+}
+
+.hero-image img{
+width:480px;
+max-width:100%;
+border-radius:30px;
+
+box-shadow:
+0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats{
+padding:80px 8%;
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+}
+
+.stat-card{
+background:white;
+padding:40px;
+text-align:center;
+border-radius:25px;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,0.08);
+}
+
+.stat-card h2{
+font-size:42px;
+color:#2d6a4f;
+margin-bottom:10px;
+}
+
+/* =========================
+   PROGRAMS
+========================= */
+
+.programs{
+padding:90px 8%;
+}
+
+.programs h2{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+color:#1b4332;
+}
+
+.program-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.program-card{
+background:white;
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+font-size:24px;
+
+color:#1b4332;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,0.08);
+
+transition:0.3s;
+}
+
+.program-card:hover{
+transform:translateY(-10px);
+}
+
+.program-card h3{
+margin-top:10px;
+font-size:22px;
+}
+
+/* =========================
+   WHY SECTION
+========================= */
+
+.why{
+padding:90px 8%;
+background:white;
+}
+
+.why h2{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.why-card{
+background:#f7fff8;
+
+padding:35px;
+
+border-radius:20px;
+
+font-weight:600;
+
+text-align:center;
+
+box-shadow:
+0 8px 20px rgba(0,0,0,0.06);
+}
+
+/* =========================
+   TESTIMONIALS
+========================= */
+
+.testimonials{
+padding:90px 8%;
+}
+
+.testimonials h2{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.testimonial-card{
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,0.08);
+}
+
+.testimonial-card p{
+margin-top:15px;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.cta{
+padding:100px 8%;
+text-align:center;
+
+background:linear-gradient(
+135deg,
+#2d6a4f,
+#52b788
+);
+
+color:white;
+}
+
+.cta h2{
+font-size:42px;
+margin-bottom:25px;
+}
+
+.cta .btn-primary{
+background:white;
+color:#2d6a4f;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+padding:50px 8%;
+text-align:center;
+background:#1b4332;
+color:white;
+}
+
+footer h3{
+margin-bottom:15px;
+}
+
+/* =========================
+   FLOATING WHATSAPP
+========================= */
+
+.whatsapp{
+position:fixed;
+
+right:25px;
+bottom:25px;
+
+width:65px;
+height:65px;
+
+background:#25D366;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+border-radius:50%;
+
+font-size:28px;
+
+color:white;
+
+box-shadow:
+0 10px 20px rgba(0,0,0,0.2);
+
+z-index:999;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+padding-top:40px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.hero-image{
+margin-bottom:30px;
+}
+
+.hero-image img{
+width:300px;
+}
+
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+
+.navbar nav a{
+margin:0 10px;
+}
+
+.programs h2,
+.why h2,
+.testimonials h2,
+.cta h2{
+font-size:32px;
+}
+
+}
